@@ -1,7 +1,7 @@
 Ubuntu20.04上にROS Noeticのセットアップをした環境を対象にemcl_with_landmarkの環境構築について説明します．
 ## 環境構築
 下記のコマンドを実行してください．
-git cloneからsourceまで
+* git cloneからsourceまで
 ```
 $ cd 
 $ mkdir orne_ws
@@ -14,13 +14,13 @@ $ catkin build
 $ source ~/.bashrc
 ```
 
-Pythonスクリプトに権限を与える
+* Pythonスクリプトに権限を与える
 ```
 $ cd theta_simple_stitching/script
 $ chmod +x simple_stiching.py
 ```
 
-ypspurとrobot-localizationのインストール
+* ypspurとrobot-localizationのインストール
 ```
 $ sudo apt install ros-noetic-ypspur
 $ sudo apt install ros-noetic-robot-localization
